@@ -1,0 +1,16 @@
+{
+  "data_sha256": "d54c3de1123dd85961d01cef941b8eb5b881476b11fcaf2c10154168141fe0a6",
+  "iterations": 60,
+  "neighbors": 32,
+  "seed": 42,
+  "numpy_version": "2.3.5",
+  "seconds": 266.076,
+  "city_count": 6137,
+  "start_id": 3753,
+  "closed": true,
+  "edge_count": 6137,
+  "raw_length": 88284.17414855832,
+  "coordinate_divisor": 100,
+  "score": 882.8417414855833,
+  "open_raw_length": 88271.17414855832
+}
